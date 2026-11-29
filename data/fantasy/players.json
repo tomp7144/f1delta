@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-22T20:38:50.667Z",
+  "syncedAt": "2026-11-29T14:59:33.396Z",
   "season": 2026,
   "assets": [
     {
@@ -8,7 +8,7 @@
       "type": "driver",
       "team": "Mercedes",
       "price": 27.7,
-      "points": 813,
+      "points": 822,
       "pageId": "kimi-antonelli",
       "priceDelta": 0
     },
@@ -18,7 +18,7 @@
       "type": "driver",
       "team": "Red Bull Racing",
       "price": 29.4,
-      "points": 687,
+      "points": 692,
       "pageId": "max-verstappen",
       "priceDelta": 0
     },
@@ -28,7 +28,7 @@
       "type": "driver",
       "team": "Ferrari",
       "price": 25.4,
-      "points": 580,
+      "points": 582,
       "pageId": "lewis-hamilton",
       "priceDelta": 0
     },
@@ -38,7 +38,7 @@
       "type": "driver",
       "team": "Ferrari",
       "price": 24.9,
-      "points": 539,
+      "points": 543,
       "pageId": "charles-leclerc",
       "priceDelta": 0
     },
@@ -48,7 +48,7 @@
       "type": "driver",
       "team": "Mercedes",
       "price": 27.1,
-      "points": 501,
+      "points": 511,
       "pageId": "george-russell",
       "priceDelta": 0
     },
@@ -58,7 +58,7 @@
       "type": "driver",
       "team": "McLaren",
       "price": 26.3,
-      "points": 480,
+      "points": 488,
       "pageId": "lando-norris",
       "priceDelta": 0
     },
@@ -68,7 +68,7 @@
       "type": "driver",
       "team": "McLaren",
       "price": 22.8,
-      "points": 359,
+      "points": 366,
       "pageId": "oscar-piastri",
       "priceDelta": 0
     },
@@ -78,7 +78,7 @@
       "type": "driver",
       "team": "Red Bull Racing",
       "price": 16.7,
-      "points": 267,
+      "points": 273,
       "pageId": "isack-hadjar",
       "priceDelta": 0
     },
@@ -88,7 +88,7 @@
       "type": "driver",
       "team": "Racing Bulls",
       "price": 12.3,
-      "points": 222,
+      "points": 223,
       "pageId": "liam-lawson",
       "priceDelta": 0
     },
@@ -128,7 +128,7 @@
       "type": "driver",
       "team": "Racing Bulls",
       "price": 8.8,
-      "points": 140,
+      "points": 143,
       "pageId": "arvid-lindblad",
       "priceDelta": 0
     },
@@ -268,7 +268,7 @@
       "type": "constructor",
       "team": "Mercedes",
       "price": 34,
-      "points": 1632,
+      "points": 1661,
       "pageId": "mercedes",
       "priceDelta": 0
     },
@@ -278,7 +278,7 @@
       "type": "constructor",
       "team": "Ferrari",
       "price": 29.4,
-      "points": 1365,
+      "points": 1381,
       "pageId": "ferrari",
       "priceDelta": 0
     },
@@ -288,7 +288,7 @@
       "type": "constructor",
       "team": "Red Bull Racing",
       "price": 33.9,
-      "points": 1176,
+      "points": 1197,
       "pageId": "red-bull",
       "priceDelta": 0
     },
@@ -298,7 +298,7 @@
       "type": "constructor",
       "team": "McLaren",
       "price": 33.6,
-      "points": 1102,
+      "points": 1127,
       "pageId": "mclaren",
       "priceDelta": 0
     },
@@ -308,7 +308,7 @@
       "type": "constructor",
       "team": "Racing Bulls",
       "price": 18.9,
-      "points": 645,
+      "points": 659,
       "pageId": "racing-bulls",
       "priceDelta": 0
     },
@@ -318,7 +318,7 @@
       "type": "constructor",
       "team": "Alpine",
       "price": 18.2,
-      "points": 457,
+      "points": 460,
       "pageId": "alpine",
       "priceDelta": 0
     },
@@ -328,7 +328,7 @@
       "type": "constructor",
       "team": "Audi",
       "price": 12.8,
-      "points": 355,
+      "points": 358,
       "pageId": "audi",
       "priceDelta": 0
     },
@@ -338,7 +338,7 @@
       "type": "constructor",
       "team": "Haas F1 Team",
       "price": 12,
-      "points": 321,
+      "points": 324,
       "pageId": "haas",
       "priceDelta": 0
     },
@@ -348,7 +348,7 @@
       "type": "constructor",
       "team": "Williams",
       "price": 13.8,
-      "points": 247,
+      "points": 246,
       "pageId": "williams",
       "priceDelta": 0
     },
@@ -358,7 +358,7 @@
       "type": "constructor",
       "team": "Aston Martin",
       "price": 3.3,
-      "points": -76,
+      "points": -77,
       "pageId": "aston-martin",
       "priceDelta": 0
     },
@@ -368,7 +368,7 @@
       "type": "constructor",
       "team": "Cadillac",
       "price": 3,
-      "points": -116,
+      "points": -117,
       "pageId": "cadillac",
       "priceDelta": 0
     }
