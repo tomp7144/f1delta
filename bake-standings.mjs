@@ -32,6 +32,8 @@ try {
   );
   console.log(`[F1Delta] baked ${standings.length} standings -> public/standings.json`);
 } catch (err) {
-  console.error("[F1Delta] standings bake failed:", err.message);
-  process.exit(1);
+  // Fail softly like bake-latest.mjs: if Jolpica refuses or is down, keep the
+  // existing public/standings.json and let the rest of the bake carry on.
+  console.warn(`[F1Delta] standings bake failed: ${err.message}. Keeping existing data.`);
+  process.exit(0);
 }
