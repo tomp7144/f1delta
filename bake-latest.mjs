@@ -82,6 +82,25 @@ async function getJSON(url) {
   return res.json();
 }
 
+/** Look up a race's full name (e.g. "Qatar Grand Prix") in the local F1DB
+ *  archive by date. Allows ±1 day for races whose UTC start crosses midnight. */
+async function f1dbRaceName(dateStart) {
+  if (!dateStart) return null;
+  try {
+    const races = JSON.parse(await readFile(path.resolve("./data/f1db/f1db-races.json"), "utf8"));
+    const gps = JSON.parse(await readFile(path.resolve("./data/f1db/f1db-grands-prix.json"), "utf8"));
+    const t = new Date(dateStart.slice(0, 10)).getTime();
+    const DAY = 86400000;
+    const match = races
+      .map((r) => ({ r, d: Math.abs(new Date(r.date).getTime() - t) }))
+      .filter((x) => x.d <= DAY)
+      .sort((a, b) => a.d - b.d)[0];
+    return match ? gps.find((g) => g.id === match.r.grandPrixId)?.fullName || null : null;
+  } catch {
+    return null;
+  }
+}
+
 async function main() {
   const year = Number(process.argv[2]) || new Date().getFullYear();
 
@@ -129,8 +148,15 @@ async function main() {
     process.exit(0);
   }
 
-  // Null-guard: prefer the meetings API name; if absent, keep last-committed name; last resort: country fallback.
-  const sessionName = meetings[0]?.meeting_name || existing?.session?.name || `${race.country_name} GP`;
+  // Name: prefer the meetings API; else the F1DB schedule for this race's date;
+  // reuse the last-committed name only if it's the same meeting (never carry
+  // the previous race's name onto a new one); last resort: country fallback.
+  const sameMeeting = existing?.session?.meetingKey === race.meeting_key;
+  const sessionName =
+    meetings[0]?.meeting_name ||
+    (await f1dbRaceName(race.date_start)) ||
+    (sameMeeting ? existing?.session?.name : null) ||
+    `${race.country_name} Grand Prix`;
 
   const out = {
     session: {
