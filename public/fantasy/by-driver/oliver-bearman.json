@@ -2,8 +2,8 @@
   "driverId": "oliver-bearman",
   "name": "Oliver Bearman",
   "career": {
-    "score": 131,
-    "races": 48,
+    "score": 136,
+    "races": 49,
     "partial": 3
   },
   "seasons": [
@@ -21,8 +21,8 @@
     },
     {
       "year": 2026,
-      "score": -48,
-      "races": 21,
+      "score": -43,
+      "races": 22,
       "partial": 2
     }
   ]

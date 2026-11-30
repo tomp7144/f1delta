@@ -11,10 +11,10 @@
   "totals": {
     "seasons": 4,
     "drivers": 1,
-    "races": 91,
+    "races": 92,
     "wins": 7,
-    "podiums": 23,
-    "poles": 11,
+    "podiums": 24,
+    "poles": 12,
     "championships": 0
   },
   "roles": [
@@ -28,13 +28,13 @@
       "driverId": "george-russell",
       "driverName": "George Russell",
       "stats": {
-        "races": 91,
+        "races": 92,
         "wins": 7,
-        "podiums": 23,
-        "poles": 11,
+        "podiums": 24,
+        "poles": 12,
         "championships": 0
       }
     }
   ],
-  "updated": "2026-11-22"
+  "updated": "2026-11-30"
 }

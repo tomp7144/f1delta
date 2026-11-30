@@ -11,7 +11,7 @@
   "totals": {
     "seasons": 3,
     "drivers": 1,
-    "races": 69,
+    "races": 70,
     "wins": 4,
     "podiums": 26,
     "poles": 4,
@@ -28,7 +28,7 @@
       "driverId": "charles-leclerc",
       "driverName": "Charles Leclerc",
       "stats": {
-        "races": 69,
+        "races": 70,
         "wins": 4,
         "podiums": 26,
         "poles": 4,
@@ -37,5 +37,5 @@
       }
     }
   ],
-  "updated": "2026-11-22"
+  "updated": "2026-11-30"
 }

@@ -2,8 +2,8 @@
   "driverId": "lando-norris",
   "name": "Lando Norris",
   "career": {
-    "score": 2529,
-    "races": 173,
+    "score": 2543,
+    "races": 174,
     "partial": 0
   },
   "seasons": [
@@ -51,8 +51,8 @@
     },
     {
       "year": 2026,
-      "score": 354,
-      "races": 21,
+      "score": 368,
+      "races": 22,
       "partial": 0
     }
   ]

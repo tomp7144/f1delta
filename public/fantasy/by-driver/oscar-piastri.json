@@ -2,8 +2,8 @@
   "driverId": "oscar-piastri",
   "name": "Oscar Piastri",
   "career": {
-    "score": 1370,
-    "races": 91,
+    "score": 1404,
+    "races": 92,
     "partial": 0
   },
   "seasons": [
@@ -27,8 +27,8 @@
     },
     {
       "year": 2026,
-      "score": 263,
-      "races": 21,
+      "score": 297,
+      "races": 22,
       "partial": 0
     }
   ]

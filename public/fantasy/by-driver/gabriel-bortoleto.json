@@ -2,8 +2,8 @@
   "driverId": "gabriel-bortoleto",
   "name": "Gabriel Bortoleto",
   "career": {
-    "score": 65,
-    "races": 45,
+    "score": 75,
+    "races": 46,
     "partial": 1
   },
   "seasons": [
@@ -15,8 +15,8 @@
     },
     {
       "year": 2026,
-      "score": 75,
-      "races": 21,
+      "score": 85,
+      "races": 22,
       "partial": 0
     }
   ]

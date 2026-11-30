@@ -11,7 +11,7 @@
   "totals": {
     "seasons": 19,
     "drivers": 6,
-    "races": 376,
+    "races": 377,
     "wins": 75,
     "podiums": 143,
     "poles": 52,
@@ -108,7 +108,7 @@
       "driverId": "max-verstappen",
       "driverName": "Max Verstappen",
       "stats": {
-        "races": 231,
+        "races": 232,
         "wins": 75,
         "podiums": 140,
         "poles": 51,
@@ -116,5 +116,5 @@
       }
     }
   ],
-  "updated": "2026-11-22"
+  "updated": "2026-11-30"
 }

@@ -2,8 +2,8 @@
   "driverId": "isack-hadjar",
   "name": "Isack Hadjar",
   "career": {
-    "score": 182,
-    "races": 42,
+    "score": 186,
+    "races": 43,
     "partial": 3
   },
   "seasons": [
@@ -15,8 +15,8 @@
     },
     {
       "year": 2026,
-      "score": 180,
-      "races": 18,
+      "score": 184,
+      "races": 19,
       "partial": 2
     }
   ]

@@ -2,8 +2,8 @@
   "driverId": "lance-stroll",
   "name": "Lance Stroll",
   "career": {
-    "score": 580,
-    "races": 213,
+    "score": 560,
+    "races": 214,
     "partial": 7
   },
   "seasons": [
@@ -63,8 +63,8 @@
     },
     {
       "year": 2026,
-      "score": -244,
-      "races": 21,
+      "score": -264,
+      "races": 22,
       "partial": 2
     }
   ]

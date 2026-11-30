@@ -2,8 +2,8 @@
   "driverId": "valtteri-bottas",
   "name": "Valtteri Bottas",
   "career": {
-    "score": 2474,
-    "races": 268,
+    "score": 2478,
+    "races": 269,
     "partial": 1
   },
   "seasons": [
@@ -81,8 +81,8 @@
     },
     {
       "year": 2026,
-      "score": -150,
-      "races": 21,
+      "score": -146,
+      "races": 22,
       "partial": 0
     }
   ]

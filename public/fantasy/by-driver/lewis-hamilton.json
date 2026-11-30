@@ -2,8 +2,8 @@
   "driverId": "lewis-hamilton",
   "name": "Lewis Hamilton",
   "career": {
-    "score": 8680,
-    "races": 401,
+    "score": 8696,
+    "races": 402,
     "partial": 4
   },
   "seasons": [
@@ -123,8 +123,8 @@
     },
     {
       "year": 2026,
-      "score": 425,
-      "races": 21,
+      "score": 441,
+      "races": 22,
       "partial": 0
     }
   ]

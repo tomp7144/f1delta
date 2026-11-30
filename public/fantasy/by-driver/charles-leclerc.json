@@ -2,8 +2,8 @@
   "driverId": "charles-leclerc",
   "name": "Charles Leclerc",
   "career": {
-    "score": 2903,
-    "races": 194,
+    "score": 2913,
+    "races": 195,
     "partial": 0
   },
   "seasons": [
@@ -57,8 +57,8 @@
     },
     {
       "year": 2026,
-      "score": 363,
-      "races": 21,
+      "score": 373,
+      "races": 22,
       "partial": 0
     }
   ]

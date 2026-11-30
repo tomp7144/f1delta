@@ -4,55 +4,55 @@
     {
       "pos": 1,
       "code": "ANT",
-      "points": 402,
+      "points": 427,
       "team": "Mercedes"
     },
     {
       "pos": 2,
       "code": "VER",
-      "points": 304,
+      "points": 316,
       "team": "Red Bull"
     },
     {
       "pos": 3,
-      "code": "HAM",
-      "points": 267,
-      "team": "Ferrari"
+      "code": "RUS",
+      "points": 282,
+      "team": "Mercedes"
     },
     {
       "pos": 4,
-      "code": "RUS",
-      "points": 264,
-      "team": "Mercedes"
+      "code": "HAM",
+      "points": 275,
+      "team": "Ferrari"
     },
     {
       "pos": 5,
       "code": "NOR",
-      "points": 264,
+      "points": 274,
       "team": "McLaren"
     },
     {
       "pos": 6,
       "code": "LEC",
-      "points": 250,
+      "points": 256,
       "team": "Ferrari"
     },
     {
       "pos": 7,
       "code": "PIA",
-      "points": 167,
+      "points": 182,
       "team": "McLaren"
     },
     {
       "pos": 8,
       "code": "HAD",
-      "points": 122,
+      "points": 126,
       "team": "Red Bull"
     },
     {
       "pos": 9,
       "code": "LAW",
-      "points": 89,
+      "points": 91,
       "team": "RB F1 Team"
     },
     {
@@ -82,7 +82,7 @@
     {
       "pos": 14,
       "code": "BOR",
-      "points": 14,
+      "points": 15,
       "team": "Audi"
     },
     {

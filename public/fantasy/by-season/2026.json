@@ -2,53 +2,53 @@
   "year": 2026,
   "drivers": {
     "george-russell": {
-      "score": 319,
-      "races": 21,
+      "score": 345,
+      "races": 22,
       "partial": 0
     },
     "kimi-antonelli": {
-      "score": 629,
-      "races": 21,
+      "score": 670,
+      "races": 22,
       "partial": 0
     },
     "charles-leclerc": {
-      "score": 363,
-      "races": 21,
+      "score": 373,
+      "races": 22,
       "partial": 0
     },
     "lewis-hamilton": {
-      "score": 425,
-      "races": 21,
+      "score": 441,
+      "races": 22,
       "partial": 0
     },
     "lando-norris": {
-      "score": 354,
-      "races": 21,
+      "score": 368,
+      "races": 22,
       "partial": 0
     },
     "max-verstappen": {
-      "score": 522,
-      "races": 21,
+      "score": 543,
+      "races": 22,
       "partial": 1
     },
     "oliver-bearman": {
-      "score": -48,
-      "races": 21,
+      "score": -43,
+      "races": 22,
       "partial": 2
     },
     "arvid-lindblad": {
-      "score": 104,
-      "races": 21,
+      "score": 87,
+      "races": 22,
       "partial": 0
     },
     "gabriel-bortoleto": {
-      "score": 75,
-      "races": 21,
+      "score": 85,
+      "races": 22,
       "partial": 0
     },
     "pierre-gasly": {
       "score": 88,
-      "races": 21,
+      "races": 22,
       "partial": 0
     },
     "esteban-ocon": {
@@ -58,57 +58,57 @@
     },
     "alexander-albon": {
       "score": -62,
-      "races": 21,
+      "races": 22,
       "partial": 0
     },
     "liam-lawson": {
-      "score": 172,
-      "races": 21,
+      "score": 177,
+      "races": 22,
       "partial": 1
     },
     "franco-colapinto": {
-      "score": 68,
-      "races": 21,
+      "score": 72,
+      "races": 22,
       "partial": 0
     },
     "carlos-sainz-jr": {
-      "score": 43,
-      "races": 21,
+      "score": 45,
+      "races": 22,
       "partial": 1
     },
     "sergio-perez": {
-      "score": -38,
-      "races": 21,
+      "score": -30,
+      "races": 22,
       "partial": 0
     },
     "lance-stroll": {
-      "score": -244,
-      "races": 21,
+      "score": -264,
+      "races": 22,
       "partial": 2
     },
     "fernando-alonso": {
-      "score": -70,
-      "races": 21,
+      "score": -90,
+      "races": 22,
       "partial": 0
     },
     "valtteri-bottas": {
-      "score": -150,
-      "races": 21,
+      "score": -146,
+      "races": 22,
       "partial": 0
     },
     "isack-hadjar": {
-      "score": 180,
-      "races": 18,
+      "score": 184,
+      "races": 19,
       "partial": 2
     },
     "oscar-piastri": {
-      "score": 263,
-      "races": 21,
+      "score": 297,
+      "races": 22,
       "partial": 0
     },
     "nico-hulkenberg": {
-      "score": 39,
-      "races": 21,
+      "score": 45,
+      "races": 22,
       "partial": 0
     },
     "yuki-tsunoda": {
@@ -122,8 +122,8 @@
       "partial": 0
     },
     "rafael-camara": {
-      "score": -17,
-      "races": 2,
+      "score": -12,
+      "races": 3,
       "partial": 0
     }
   },
@@ -337,6 +337,16 @@
       "topName": "Oscar Piastri",
       "topScore": 47,
       "partial": true
+    },
+    {
+      "round": 22,
+      "raceId": 1171,
+      "gpId": "qatar",
+      "name": "Qatar GP",
+      "topId": "kimi-antonelli",
+      "topName": "Kimi Antonelli",
+      "topScore": 41,
+      "partial": false
     }
   ]
 }

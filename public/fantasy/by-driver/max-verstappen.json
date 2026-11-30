@@ -2,8 +2,8 @@
   "driverId": "max-verstappen",
   "name": "Max Verstappen",
   "career": {
-    "score": 5856,
-    "races": 254,
+    "score": 5877,
+    "races": 255,
     "partial": 5
   },
   "seasons": [
@@ -75,8 +75,8 @@
     },
     {
       "year": 2026,
-      "score": 522,
-      "races": 21,
+      "score": 543,
+      "races": 22,
       "partial": 1
     }
   ]

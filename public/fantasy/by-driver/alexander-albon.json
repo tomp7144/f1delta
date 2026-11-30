@@ -3,7 +3,7 @@
   "name": "Alexander Albon",
   "career": {
     "score": 435,
-    "races": 150,
+    "races": 151,
     "partial": 5
   },
   "seasons": [
@@ -46,7 +46,7 @@
     {
       "year": 2026,
       "score": -62,
-      "races": 21,
+      "races": 22,
       "partial": 0
     }
   ]

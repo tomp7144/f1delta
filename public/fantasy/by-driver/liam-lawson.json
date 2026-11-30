@@ -2,8 +2,8 @@
   "driverId": "liam-lawson",
   "name": "Liam Lawson",
   "career": {
-    "score": 189,
-    "races": 56,
+    "score": 194,
+    "races": 57,
     "partial": 1
   },
   "seasons": [
@@ -27,8 +27,8 @@
     },
     {
       "year": 2026,
-      "score": 172,
-      "races": 21,
+      "score": 177,
+      "races": 22,
       "partial": 1
     }
   ]
