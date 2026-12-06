@@ -7024,5 +7024,11 @@
     "topDriverName": "Kimi Antonelli",
     "topScore": 41,
     "partial": false
+  },
+  "1172": {
+    "topDriverId": "max-verstappen",
+    "topDriverName": "Max Verstappen",
+    "topScore": 53,
+    "partial": false
   }
 }

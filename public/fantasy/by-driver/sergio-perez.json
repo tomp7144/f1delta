@@ -2,8 +2,8 @@
   "driverId": "sergio-perez",
   "name": "Sergio Pérez",
   "career": {
-    "score": 2960,
-    "races": 305,
+    "score": 2966,
+    "races": 306,
     "partial": 2
   },
   "seasons": [
@@ -93,8 +93,8 @@
     },
     {
       "year": 2026,
-      "score": -30,
-      "races": 22,
+      "score": -24,
+      "races": 23,
       "partial": 0
     }
   ]

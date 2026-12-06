@@ -4,49 +4,49 @@
     {
       "pos": 1,
       "code": "ANT",
-      "points": 427,
+      "points": 442,
       "team": "Mercedes"
     },
     {
       "pos": 2,
       "code": "VER",
-      "points": 316,
+      "points": 341,
       "team": "Red Bull"
     },
     {
       "pos": 3,
       "code": "RUS",
-      "points": 282,
+      "points": 292,
       "team": "Mercedes"
     },
     {
       "pos": 4,
-      "code": "HAM",
-      "points": 275,
-      "team": "Ferrari"
+      "code": "NOR",
+      "points": 286,
+      "team": "McLaren"
     },
     {
       "pos": 5,
-      "code": "NOR",
-      "points": 274,
-      "team": "McLaren"
+      "code": "HAM",
+      "points": 283,
+      "team": "Ferrari"
     },
     {
       "pos": 6,
       "code": "LEC",
-      "points": 256,
+      "points": 262,
       "team": "Ferrari"
     },
     {
       "pos": 7,
       "code": "PIA",
-      "points": 182,
+      "points": 200,
       "team": "McLaren"
     },
     {
       "pos": 8,
       "code": "HAD",
-      "points": 126,
+      "points": 130,
       "team": "Red Bull"
     },
     {
@@ -58,7 +58,7 @@
     {
       "pos": 10,
       "code": "GAS",
-      "points": 52,
+      "points": 54,
       "team": "Alpine F1 Team"
     },
     {
@@ -76,7 +76,7 @@
     {
       "pos": 13,
       "code": "BEA",
-      "points": 23,
+      "points": 24,
       "team": "Haas F1 Team"
     },
     {

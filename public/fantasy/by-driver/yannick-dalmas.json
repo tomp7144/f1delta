@@ -2,7 +2,7 @@
   "driverId": "yannick-dalmas",
   "name": "Yannick Dalmas",
   "career": {
-    "score": 154,
+    "score": 174,
     "races": 50,
     "partial": 15
   },
@@ -21,7 +21,7 @@
     },
     {
       "year": 1989,
-      "score": -20,
+      "score": 0,
       "races": 15,
       "partial": 9
     },

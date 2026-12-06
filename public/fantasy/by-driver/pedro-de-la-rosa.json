@@ -2,7 +2,7 @@
   "driverId": "pedro-de-la-rosa",
   "name": "Pedro de la Rosa",
   "career": {
-    "score": -321,
+    "score": -323,
     "races": 107,
     "partial": 2
   },
@@ -57,7 +57,7 @@
     },
     {
       "year": 2012,
-      "score": -2,
+      "score": -4,
       "races": 20,
       "partial": 1
     }

@@ -2,8 +2,8 @@
   "driverId": "george-russell",
   "name": "George Russell",
   "career": {
-    "score": 1791,
-    "races": 174,
+    "score": 1809,
+    "races": 175,
     "partial": 0
   },
   "seasons": [
@@ -51,8 +51,8 @@
     },
     {
       "year": 2026,
-      "score": 345,
-      "races": 22,
+      "score": 363,
+      "races": 23,
       "partial": 0
     }
   ]

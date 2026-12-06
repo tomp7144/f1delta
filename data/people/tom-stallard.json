@@ -11,9 +11,9 @@
   "totals": {
     "seasons": 13,
     "drivers": 5,
-    "races": 274,
+    "races": 275,
     "wins": 10,
-    "podiums": 34,
+    "podiums": 35,
     "poles": 6,
     "championships": 0
   },
@@ -92,13 +92,13 @@
       "driverId": "oscar-piastri",
       "driverName": "Oscar Piastri",
       "stats": {
-        "races": 92,
+        "races": 93,
         "wins": 9,
-        "podiums": 30,
+        "podiums": 31,
         "poles": 6,
         "championships": 0
       }
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-06"
 }

@@ -2,8 +2,8 @@
   "driverId": "nico-hulkenberg",
   "name": "Nico Hülkenberg",
   "career": {
-    "score": 830,
-    "races": 276,
+    "score": 834,
+    "races": 277,
     "partial": 2
   },
   "seasons": [
@@ -93,8 +93,8 @@
     },
     {
       "year": 2026,
-      "score": 45,
-      "races": 22,
+      "score": 49,
+      "races": 23,
       "partial": 0
     }
   ]

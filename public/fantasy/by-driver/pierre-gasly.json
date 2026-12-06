@@ -2,8 +2,8 @@
   "driverId": "pierre-gasly",
   "name": "Pierre Gasly",
   "career": {
-    "score": 769,
-    "races": 200,
+    "score": 780,
+    "races": 201,
     "partial": 3
   },
   "seasons": [
@@ -63,8 +63,8 @@
     },
     {
       "year": 2026,
-      "score": 88,
-      "races": 22,
+      "score": 99,
+      "races": 23,
       "partial": 0
     }
   ]

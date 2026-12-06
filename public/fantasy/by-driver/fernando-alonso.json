@@ -2,8 +2,8 @@
   "driverId": "fernando-alonso",
   "name": "Fernando Alonso",
   "career": {
-    "score": 4606,
-    "races": 450,
+    "score": 4612,
+    "races": 451,
     "partial": 5
   },
   "seasons": [
@@ -141,8 +141,8 @@
     },
     {
       "year": 2026,
-      "score": -90,
-      "races": 22,
+      "score": -84,
+      "races": 23,
       "partial": 0
     }
   ]

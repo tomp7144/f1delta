@@ -16,7 +16,7 @@
       "driverId": "kimi-antonelli",
       "name": "Kimi Antonelli",
       "code": "ANT",
-      "points": 427,
+      "points": 442,
       "teamId": "mercedes",
       "team": "Mercedes"
     },
@@ -25,7 +25,7 @@
       "driverId": "max-verstappen",
       "name": "Max Verstappen",
       "code": "VER",
-      "points": 316,
+      "points": 341,
       "teamId": "red-bull",
       "team": "Red Bull"
     },
@@ -34,34 +34,34 @@
       "driverId": "george-russell",
       "name": "George Russell",
       "code": "RUS",
-      "points": 282,
+      "points": 294,
       "teamId": "mercedes",
       "team": "Mercedes"
     },
     {
       "position": 4,
-      "driverId": "lewis-hamilton",
-      "name": "Lewis Hamilton",
-      "code": "HAM",
-      "points": 275,
-      "teamId": "ferrari",
-      "team": "Ferrari"
-    },
-    {
-      "position": 5,
       "driverId": "lando-norris",
       "name": "Lando Norris",
       "code": "NOR",
-      "points": 274,
+      "points": 284,
       "teamId": "mclaren",
       "team": "McLaren"
+    },
+    {
+      "position": 5,
+      "driverId": "lewis-hamilton",
+      "name": "Lewis Hamilton",
+      "code": "HAM",
+      "points": 283,
+      "teamId": "ferrari",
+      "team": "Ferrari"
     },
     {
       "position": 6,
       "driverId": "charles-leclerc",
       "name": "Charles Leclerc",
       "code": "LEC",
-      "points": 256,
+      "points": 262,
       "teamId": "ferrari",
       "team": "Ferrari"
     },
@@ -70,7 +70,7 @@
       "driverId": "oscar-piastri",
       "name": "Oscar Piastri",
       "code": "PIA",
-      "points": 182,
+      "points": 200,
       "teamId": "mclaren",
       "team": "McLaren"
     },
@@ -79,7 +79,7 @@
       "driverId": "isack-hadjar",
       "name": "Isack Hadjar",
       "code": "HAD",
-      "points": 126,
+      "points": 130,
       "teamId": "red-bull",
       "team": "Red Bull"
     },
@@ -97,7 +97,7 @@
       "driverId": "pierre-gasly",
       "name": "Pierre Gasly",
       "code": "GAS",
-      "points": 52,
+      "points": 54,
       "teamId": "alpine",
       "team": "Alpine"
     },
@@ -124,7 +124,7 @@
       "driverId": "oliver-bearman",
       "name": "Oliver Bearman",
       "code": "BEA",
-      "points": 23,
+      "points": 24,
       "teamId": "haas",
       "team": "Haas"
     },
@@ -242,28 +242,28 @@
       "position": 1,
       "constructorId": "mercedes",
       "name": "Mercedes",
-      "points": 709,
+      "points": 736,
       "championshipWon": true
     },
     {
       "position": 2,
       "constructorId": "ferrari",
       "name": "Ferrari",
-      "points": 531,
+      "points": 545,
       "championshipWon": false
     },
     {
       "position": 3,
       "constructorId": "red-bull",
       "name": "Red Bull",
-      "points": 456,
+      "points": 485,
       "championshipWon": false
     },
     {
       "position": 4,
       "constructorId": "mclaren",
       "name": "McLaren",
-      "points": 456,
+      "points": 484,
       "championshipWon": false
     },
     {
@@ -277,14 +277,14 @@
       "position": 6,
       "constructorId": "alpine",
       "name": "Alpine",
-      "points": 87,
+      "points": 89,
       "championshipWon": false
     },
     {
       "position": 7,
       "constructorId": "haas",
       "name": "Haas",
-      "points": 31,
+      "points": 32,
       "championshipWon": false
     },
     {
@@ -475,10 +475,10 @@
       "round": 23,
       "grandPrixId": "abu-dhabi",
       "name": "Abu Dhabi GP",
-      "winnerId": null,
-      "winner": null
+      "winnerId": "max-verstappen",
+      "winner": "Max Verstappen"
     }
   ],
   "notes": null,
-  "updated": "2026-11-30"
+  "updated": "2026-12-06"
 }

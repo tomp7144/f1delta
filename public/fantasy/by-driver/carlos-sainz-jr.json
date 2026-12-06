@@ -2,8 +2,8 @@
   "driverId": "carlos-sainz-jr",
   "name": "Carlos Sainz Jr.",
   "career": {
-    "score": 1843,
-    "races": 254,
+    "score": 1846,
+    "races": 255,
     "partial": 5
   },
   "seasons": [
@@ -75,8 +75,8 @@
     },
     {
       "year": 2026,
-      "score": 45,
-      "races": 22,
+      "score": 48,
+      "races": 23,
       "partial": 1
     }
   ]
