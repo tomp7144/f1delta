@@ -1,0 +1,49 @@
+---
+export const prerender = true;
+import fs from "node:fs";
+import path from "node:path";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Infographic from "../../components/infographics/Infographic.astro";
+
+const { infographics } = JSON.parse(fs.readFileSync(path.resolve("./data/infographics/index.json"), "utf8"));
+const fmt = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+---
+
+<BaseLayout
+  title="F1 Infographics | f1delta"
+  description="F1 history in one picture: data-driven infographics built from every Formula 1 season since 1950."
+  canonical="https://f1delta.com/infographics"
+>
+  <div class="ig-wrap">
+    <div class="ig-head">
+      <h1>Infographics</h1>
+      <p class="ig-dek">F1 history in one picture, built from every season since 1950.</p>
+    </div>
+    <div class="ig-list">
+      {infographics.map((g: any) => (
+        <article class="ig-card">
+          <div class="ig-card-hd">
+            <a class="ig-title" href={`/infographics/${g.slug}`}>{g.title}</a>
+            <span class="ig-date">{fmt(g.published)}</span>
+          </div>
+          <p class="ig-dek">{g.dek}</p>
+          <Infographic slug={g.slug} compact href={`/infographics/${g.slug}`} />
+        </article>
+      ))}
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .ig-wrap { max-width: 900px; margin: 0 auto; padding: 0 20px 56px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); }
+  .ig-head { padding: 32px 0 18px; }
+  .ig-head h1 { font-family: var(--disp); font-size: clamp(26px, 5vw, 42px); font-weight: 700; margin: 0 0 8px; }
+  .ig-dek { font-size: 13px; color: var(--dim); margin: 0 0 12px; line-height: 1.5; }
+  .ig-list { display: flex; flex-direction: column; gap: 12px; }
+  .ig-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; }
+  .ig-card-hd { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 4px; }
+  .ig-title { font-family: var(--disp); font-size: 22px; font-weight: 700; color: var(--ink); text-decoration: none; }
+  .ig-title:hover { color: var(--red); }
+  .ig-date { font-family: var(--mono); font-size: 11px; color: var(--faint); white-space: nowrap; }
+  @media (max-width: 500px) { .ig-wrap { padding-left: 12px; padding-right: 12px; } }
+</style>

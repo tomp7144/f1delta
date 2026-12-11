@@ -1,0 +1,45 @@
+---
+export const prerender = true;
+import fs from "node:fs";
+import path from "node:path";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Infographic from "../../components/infographics/Infographic.astro";
+
+export function getStaticPaths() {
+  const { infographics } = JSON.parse(fs.readFileSync(path.resolve("./data/infographics/index.json"), "utf8"));
+  return infographics.map((g: any) => ({ params: { slug: g.slug }, props: { g } }));
+}
+const { g } = Astro.props as { g: any };
+const date = new Date(g.published + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+---
+
+<BaseLayout
+  title={`${g.title} | f1delta`}
+  description={g.dek}
+  canonical={`https://f1delta.com/infographics/${g.slug}`}
+>
+  <div class="ig-wrap">
+    <div class="ig-head">
+      <a class="ig-kicker" href="/infographics">Infographic</a>
+      <h1>{g.title}</h1>
+      <p class="ig-dek">{g.dek}</p>
+      <p class="ig-date">{date}</p>
+    </div>
+    <Infographic slug={g.slug} />
+    <p class="ig-more"><a href="/infographics">More infographics →</a></p>
+  </div>
+  <script src="/f1-records.js" defer is:inline></script>
+</BaseLayout>
+
+<style>
+  .ig-wrap { max-width: 900px; margin: 0 auto; padding: 0 20px 56px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); }
+  .ig-head { padding: 32px 0 18px; }
+  .ig-kicker { font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--red); text-decoration: none; }
+  .ig-head h1 { font-family: var(--disp); font-size: clamp(26px, 5vw, 42px); font-weight: 700; letter-spacing: -.01em; margin: 6px 0 8px; line-height: 1.05; }
+  .ig-dek { font-size: 14px; color: var(--dim); margin: 0 0 6px; line-height: 1.5; max-width: 640px; }
+  .ig-date { font-family: var(--mono); font-size: 11px; color: var(--faint); margin: 0; }
+  .ig-more { margin-top: 24px; }
+  .ig-more a { color: var(--red); font-weight: 600; text-decoration: none; font-size: 13px; }
+  .ig-more a:hover { text-decoration: underline; }
+  @media (max-width: 500px) { .ig-wrap { padding-left: 12px; padding-right: 12px; } }
+</style>

@@ -6,6 +6,10 @@
   functions    = "netlify/functions"
   edge_functions = "netlify/edge-functions"
 
+  # Claude's working branches (claude/*) never build on Netlify, to save build
+  # credits. Previews are checked locally instead. Every other build runs as before.
+  ignore = 'if [ "$CONTEXT" != "production" ] && echo "$BRANCH" | grep -q "^claude/"; then exit 0; else exit 1; fi'
+
 [build.environment]
   NODE_VERSION = "22"
 

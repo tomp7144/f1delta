@@ -157,6 +157,22 @@ entries.push({
   terms: ["f1delta", "f1δ", "dominant", "stretch", "streak", "consecutive", "podiums"],
 });
 
+// Infographics (hub + one entry each)
+entries.push({
+  type: "tool",
+  label: "Infographics — F1 history in one picture",
+  url: "/infographics",
+  terms: ["infographic", "infographics", "chart", "visual", "history"],
+});
+for (const g of r("data/infographics/index.json").infographics) {
+  entries.push({
+    type: "tool",
+    label: `Infographic: ${g.title}`,
+    url: `/infographics/${g.slug}`,
+    terms: ["infographic", ...(g.terms ?? [])],
+  });
+}
+
 const out = JSON.stringify(entries);
 fs.writeFileSync(path.join(root, "public/search-index.json"), out);
 console.log(`search-index.json: ${entries.length} entries, ${Math.round(out.length / 1024)}KB raw`);

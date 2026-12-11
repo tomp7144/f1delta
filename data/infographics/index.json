@@ -1,0 +1,13 @@
+{
+  "_note": "Published infographics, newest first. The first entry is the one on the homepage. Data for each comes from derive-infographics.mjs; the drawing is src/components/infographics/<kind>.",
+  "infographics": [
+    {
+      "slug": "rule-changes-dynasties",
+      "kind": "rule-changes-dynasties",
+      "title": "Do rule changes create dynasties?",
+      "dek": "Every drivers' champion since 1950, split at each major rule reset, with every streak of three or more titles for one team marked.",
+      "published": "2026-12-11",
+      "terms": ["regulations", "rule changes", "dynasty", "dominance", "streak", "eras", "champions"]
+    }
+  ]
+}

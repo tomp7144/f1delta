@@ -3,6 +3,7 @@ export const prerender = true;
 import fs from "node:fs";
 import path from "node:path";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Infographic from "../components/infographics/Infographic.astro";
 
 // ── Real f1δ: top 5 all-time career scores ────────────────────────────
 type F1dEntry = { driverId: string; name: string; career: number };
@@ -15,6 +16,14 @@ try {
     .sort((a, b) => b.career - a.career)
     .slice(0, 5)
     .map(d => ({ driverId: d.driverId, name: d.name, career: d.career }));
+} catch {}
+
+// ── Latest infographic (first entry in data/infographics/index.json) ──
+let latestIg: { slug: string; title: string } | null = null;
+try {
+  latestIg = JSON.parse(
+    fs.readFileSync(path.resolve("./data/infographics/index.json"), "utf8")
+  ).infographics[0] ?? null;
 } catch {}
 
 // ── Championship standings (current season) ───────────────────────────
@@ -262,13 +271,20 @@ try {
         )}
       </div>
 
-      <!-- Editorial slot: coming soon -->
+      <!-- Infographic tile: newest entry in data/infographics/index.json -->
       <div class="tile tile-ed">
         <div class="tile-hd">
-          <span class="tile-label">Stories</span>
+          <span class="tile-label">Infographic</span>
+          <a class="tile-more" href="/infographics">All →</a>
         </div>
-        <p class="ed-coming">In-depth features and analysis — coming soon.</p>
-        <a class="ed-link" href="/about">About f1delta →</a>
+        {latestIg ? (
+          <>
+            <a class="ig-title" href={`/infographics/${latestIg.slug}`}>{latestIg.title}</a>
+            <Infographic slug={latestIg.slug} compact href={`/infographics/${latestIg.slug}`} />
+          </>
+        ) : (
+          <p class="ed-coming">In-depth features and analysis — coming soon.</p>
+        )}
       </div>
 
     </div><!-- /.hgrid -->
@@ -736,6 +752,12 @@ try {
   .ed-coming { font-size: 13px; color: var(--dim); margin: 0 0 8px; }
   .ed-link   { font-size: 12px; color: var(--dim); text-decoration: none; }
   .ed-link:hover { color: var(--ink); text-decoration: underline; }
+  .ig-title {
+    display: block; margin: -4px 0 10px;
+    font-family: var(--disp); font-weight: 700; font-size: 20px;
+    color: var(--ink); text-decoration: none;
+  }
+  .ig-title:hover { color: var(--red); }
 
   /* ── Nav grid ───────────────────────────────────────────────────────── */
   .nav-grid {

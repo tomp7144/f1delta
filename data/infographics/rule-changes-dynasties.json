@@ -1,0 +1,1142 @@
+{
+  "slug": "rule-changes-dynasties",
+  "dynastyMin": 3,
+  "firstYear": 1950,
+  "lastYear": 2026,
+  "seasons": [
+    {
+      "year": 1950,
+      "driverId": "nino-farina",
+      "driver": "Nino Farina",
+      "code": "FAR",
+      "teamId": "alfa-romeo",
+      "team": "Alfa Romeo",
+      "run": 2,
+      "runStart": 1950
+    },
+    {
+      "year": 1951,
+      "driverId": "juan-manuel-fangio",
+      "driver": "Juan Manuel Fangio",
+      "code": "FAN",
+      "teamId": "alfa-romeo",
+      "team": "Alfa Romeo",
+      "run": 2,
+      "runStart": 1950
+    },
+    {
+      "year": 1952,
+      "driverId": "alberto-ascari",
+      "driver": "Alberto Ascari",
+      "code": "ASC",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 2,
+      "runStart": 1952
+    },
+    {
+      "year": 1953,
+      "driverId": "alberto-ascari",
+      "driver": "Alberto Ascari",
+      "code": "ASC",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 2,
+      "runStart": 1952
+    },
+    {
+      "year": 1954,
+      "driverId": "juan-manuel-fangio",
+      "driver": "Juan Manuel Fangio",
+      "code": "FAN",
+      "teamId": "mercedes",
+      "team": "Mercedes",
+      "run": 2,
+      "runStart": 1954
+    },
+    {
+      "year": 1955,
+      "driverId": "juan-manuel-fangio",
+      "driver": "Juan Manuel Fangio",
+      "code": "FAN",
+      "teamId": "mercedes",
+      "team": "Mercedes",
+      "run": 2,
+      "runStart": 1954
+    },
+    {
+      "year": 1956,
+      "driverId": "juan-manuel-fangio",
+      "driver": "Juan Manuel Fangio",
+      "code": "FAN",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 1,
+      "runStart": 1956
+    },
+    {
+      "year": 1957,
+      "driverId": "juan-manuel-fangio",
+      "driver": "Juan Manuel Fangio",
+      "code": "FAN",
+      "teamId": "maserati",
+      "team": "Maserati",
+      "run": 1,
+      "runStart": 1957
+    },
+    {
+      "year": 1958,
+      "driverId": "mike-hawthorn",
+      "driver": "Mike Hawthorn",
+      "code": "HAW",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 1,
+      "runStart": 1958
+    },
+    {
+      "year": 1959,
+      "driverId": "jack-brabham",
+      "driver": "Jack Brabham",
+      "code": "BRA",
+      "teamId": "cooper",
+      "team": "Cooper",
+      "run": 2,
+      "runStart": 1959
+    },
+    {
+      "year": 1960,
+      "driverId": "jack-brabham",
+      "driver": "Jack Brabham",
+      "code": "BRA",
+      "teamId": "cooper",
+      "team": "Cooper",
+      "run": 2,
+      "runStart": 1959
+    },
+    {
+      "year": 1961,
+      "driverId": "phil-hill",
+      "driver": "Phil Hill",
+      "code": "HIL",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 1,
+      "runStart": 1961
+    },
+    {
+      "year": 1962,
+      "driverId": "graham-hill",
+      "driver": "Graham Hill",
+      "code": "HIL",
+      "teamId": "brm",
+      "team": "BRM",
+      "run": 1,
+      "runStart": 1962
+    },
+    {
+      "year": 1963,
+      "driverId": "jim-clark",
+      "driver": "Jim Clark",
+      "code": "CLA",
+      "teamId": "lotus",
+      "team": "Lotus",
+      "run": 1,
+      "runStart": 1963
+    },
+    {
+      "year": 1964,
+      "driverId": "john-surtees",
+      "driver": "John Surtees",
+      "code": "SUR",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 1,
+      "runStart": 1964
+    },
+    {
+      "year": 1965,
+      "driverId": "jim-clark",
+      "driver": "Jim Clark",
+      "code": "CLA",
+      "teamId": "lotus",
+      "team": "Lotus",
+      "run": 1,
+      "runStart": 1965
+    },
+    {
+      "year": 1966,
+      "driverId": "jack-brabham",
+      "driver": "Jack Brabham",
+      "code": "BRA",
+      "teamId": "brabham",
+      "team": "Brabham",
+      "run": 2,
+      "runStart": 1966
+    },
+    {
+      "year": 1967,
+      "driverId": "denny-hulme",
+      "driver": "Denny Hulme",
+      "code": "HUL",
+      "teamId": "brabham",
+      "team": "Brabham",
+      "run": 2,
+      "runStart": 1966
+    },
+    {
+      "year": 1968,
+      "driverId": "graham-hill",
+      "driver": "Graham Hill",
+      "code": "HIL",
+      "teamId": "lotus",
+      "team": "Lotus",
+      "run": 1,
+      "runStart": 1968
+    },
+    {
+      "year": 1969,
+      "driverId": "jackie-stewart",
+      "driver": "Jackie Stewart",
+      "code": "STE",
+      "teamId": "matra",
+      "team": "Matra",
+      "run": 1,
+      "runStart": 1969
+    },
+    {
+      "year": 1970,
+      "driverId": "jochen-rindt",
+      "driver": "Jochen Rindt",
+      "code": "RIN",
+      "teamId": "lotus",
+      "team": "Lotus",
+      "run": 1,
+      "runStart": 1970
+    },
+    {
+      "year": 1971,
+      "driverId": "jackie-stewart",
+      "driver": "Jackie Stewart",
+      "code": "STE",
+      "teamId": "tyrrell",
+      "team": "Tyrrell",
+      "run": 1,
+      "runStart": 1971
+    },
+    {
+      "year": 1972,
+      "driverId": "emerson-fittipaldi",
+      "driver": "Emerson Fittipaldi",
+      "code": "FIT",
+      "teamId": "lotus",
+      "team": "Lotus",
+      "run": 1,
+      "runStart": 1972
+    },
+    {
+      "year": 1973,
+      "driverId": "jackie-stewart",
+      "driver": "Jackie Stewart",
+      "code": "STE",
+      "teamId": "tyrrell",
+      "team": "Tyrrell",
+      "run": 1,
+      "runStart": 1973
+    },
+    {
+      "year": 1974,
+      "driverId": "emerson-fittipaldi",
+      "driver": "Emerson Fittipaldi",
+      "code": "FIT",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 1,
+      "runStart": 1974
+    },
+    {
+      "year": 1975,
+      "driverId": "niki-lauda",
+      "driver": "Niki Lauda",
+      "code": "LAU",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 1,
+      "runStart": 1975
+    },
+    {
+      "year": 1976,
+      "driverId": "james-hunt",
+      "driver": "James Hunt",
+      "code": "HUN",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 1,
+      "runStart": 1976
+    },
+    {
+      "year": 1977,
+      "driverId": "niki-lauda",
+      "driver": "Niki Lauda",
+      "code": "LAU",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 1,
+      "runStart": 1977
+    },
+    {
+      "year": 1978,
+      "driverId": "mario-andretti",
+      "driver": "Mario Andretti",
+      "code": "AND",
+      "teamId": "lotus",
+      "team": "Lotus",
+      "run": 1,
+      "runStart": 1978
+    },
+    {
+      "year": 1979,
+      "driverId": "jody-scheckter",
+      "driver": "Jody Scheckter",
+      "code": "SCH",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 1,
+      "runStart": 1979
+    },
+    {
+      "year": 1980,
+      "driverId": "alan-jones",
+      "driver": "Alan Jones",
+      "code": "JON",
+      "teamId": "williams",
+      "team": "Williams",
+      "run": 1,
+      "runStart": 1980
+    },
+    {
+      "year": 1981,
+      "driverId": "nelson-piquet",
+      "driver": "Nelson Piquet",
+      "code": "PIQ",
+      "teamId": "brabham",
+      "team": "Brabham",
+      "run": 1,
+      "runStart": 1981
+    },
+    {
+      "year": 1982,
+      "driverId": "keke-rosberg",
+      "driver": "Keke Rosberg",
+      "code": "ROS",
+      "teamId": "williams",
+      "team": "Williams",
+      "run": 1,
+      "runStart": 1982
+    },
+    {
+      "year": 1983,
+      "driverId": "nelson-piquet",
+      "driver": "Nelson Piquet",
+      "code": "PIQ",
+      "teamId": "brabham",
+      "team": "Brabham",
+      "run": 1,
+      "runStart": 1983
+    },
+    {
+      "year": 1984,
+      "driverId": "niki-lauda",
+      "driver": "Niki Lauda",
+      "code": "LAU",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 3,
+      "runStart": 1984
+    },
+    {
+      "year": 1985,
+      "driverId": "alain-prost",
+      "driver": "Alain Prost",
+      "code": "PRO",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 3,
+      "runStart": 1984
+    },
+    {
+      "year": 1986,
+      "driverId": "alain-prost",
+      "driver": "Alain Prost",
+      "code": "PRO",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 3,
+      "runStart": 1984
+    },
+    {
+      "year": 1987,
+      "driverId": "nelson-piquet",
+      "driver": "Nelson Piquet",
+      "code": "PIQ",
+      "teamId": "williams",
+      "team": "Williams",
+      "run": 1,
+      "runStart": 1987
+    },
+    {
+      "year": 1988,
+      "driverId": "ayrton-senna",
+      "driver": "Ayrton Senna",
+      "code": "SEN",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 4,
+      "runStart": 1988
+    },
+    {
+      "year": 1989,
+      "driverId": "alain-prost",
+      "driver": "Alain Prost",
+      "code": "PRO",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 4,
+      "runStart": 1988
+    },
+    {
+      "year": 1990,
+      "driverId": "ayrton-senna",
+      "driver": "Ayrton Senna",
+      "code": "SEN",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 4,
+      "runStart": 1988
+    },
+    {
+      "year": 1991,
+      "driverId": "ayrton-senna",
+      "driver": "Ayrton Senna",
+      "code": "SEN",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 4,
+      "runStart": 1988
+    },
+    {
+      "year": 1992,
+      "driverId": "nigel-mansell",
+      "driver": "Nigel Mansell",
+      "code": "MAN",
+      "teamId": "williams",
+      "team": "Williams",
+      "run": 2,
+      "runStart": 1992
+    },
+    {
+      "year": 1993,
+      "driverId": "alain-prost",
+      "driver": "Alain Prost",
+      "code": "PRO",
+      "teamId": "williams",
+      "team": "Williams",
+      "run": 2,
+      "runStart": 1992
+    },
+    {
+      "year": 1994,
+      "driverId": "michael-schumacher",
+      "driver": "Michael Schumacher",
+      "code": "MSC",
+      "teamId": "benetton",
+      "team": "Benetton",
+      "run": 2,
+      "runStart": 1994
+    },
+    {
+      "year": 1995,
+      "driverId": "michael-schumacher",
+      "driver": "Michael Schumacher",
+      "code": "MSC",
+      "teamId": "benetton",
+      "team": "Benetton",
+      "run": 2,
+      "runStart": 1994
+    },
+    {
+      "year": 1996,
+      "driverId": "damon-hill",
+      "driver": "Damon Hill",
+      "code": "HIL",
+      "teamId": "williams",
+      "team": "Williams",
+      "run": 2,
+      "runStart": 1996
+    },
+    {
+      "year": 1997,
+      "driverId": "jacques-villeneuve",
+      "driver": "Jacques Villeneuve",
+      "code": "VIL",
+      "teamId": "williams",
+      "team": "Williams",
+      "run": 2,
+      "runStart": 1996
+    },
+    {
+      "year": 1998,
+      "driverId": "mika-hakkinen",
+      "driver": "Mika Häkkinen",
+      "code": "HAK",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 2,
+      "runStart": 1998
+    },
+    {
+      "year": 1999,
+      "driverId": "mika-hakkinen",
+      "driver": "Mika Häkkinen",
+      "code": "HAK",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 2,
+      "runStart": 1998
+    },
+    {
+      "year": 2000,
+      "driverId": "michael-schumacher",
+      "driver": "Michael Schumacher",
+      "code": "MSC",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 5,
+      "runStart": 2000
+    },
+    {
+      "year": 2001,
+      "driverId": "michael-schumacher",
+      "driver": "Michael Schumacher",
+      "code": "MSC",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 5,
+      "runStart": 2000
+    },
+    {
+      "year": 2002,
+      "driverId": "michael-schumacher",
+      "driver": "Michael Schumacher",
+      "code": "MSC",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 5,
+      "runStart": 2000
+    },
+    {
+      "year": 2003,
+      "driverId": "michael-schumacher",
+      "driver": "Michael Schumacher",
+      "code": "MSC",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 5,
+      "runStart": 2000
+    },
+    {
+      "year": 2004,
+      "driverId": "michael-schumacher",
+      "driver": "Michael Schumacher",
+      "code": "MSC",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 5,
+      "runStart": 2000
+    },
+    {
+      "year": 2005,
+      "driverId": "fernando-alonso",
+      "driver": "Fernando Alonso",
+      "code": "ALO",
+      "teamId": "renault",
+      "team": "Renault",
+      "run": 2,
+      "runStart": 2005
+    },
+    {
+      "year": 2006,
+      "driverId": "fernando-alonso",
+      "driver": "Fernando Alonso",
+      "code": "ALO",
+      "teamId": "renault",
+      "team": "Renault",
+      "run": 2,
+      "runStart": 2005
+    },
+    {
+      "year": 2007,
+      "driverId": "kimi-raikkonen",
+      "driver": "Kimi Räikkönen",
+      "code": "RAI",
+      "teamId": "ferrari",
+      "team": "Ferrari",
+      "run": 1,
+      "runStart": 2007
+    },
+    {
+      "year": 2008,
+      "driverId": "lewis-hamilton",
+      "driver": "Lewis Hamilton",
+      "code": "HAM",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 1,
+      "runStart": 2008
+    },
+    {
+      "year": 2009,
+      "driverId": "jenson-button",
+      "driver": "Jenson Button",
+      "code": "BUT",
+      "teamId": "brawn",
+      "team": "Brawn",
+      "run": 1,
+      "runStart": 2009
+    },
+    {
+      "year": 2010,
+      "driverId": "sebastian-vettel",
+      "driver": "Sebastian Vettel",
+      "code": "VET",
+      "teamId": "red-bull",
+      "team": "Red Bull",
+      "run": 4,
+      "runStart": 2010
+    },
+    {
+      "year": 2011,
+      "driverId": "sebastian-vettel",
+      "driver": "Sebastian Vettel",
+      "code": "VET",
+      "teamId": "red-bull",
+      "team": "Red Bull",
+      "run": 4,
+      "runStart": 2010
+    },
+    {
+      "year": 2012,
+      "driverId": "sebastian-vettel",
+      "driver": "Sebastian Vettel",
+      "code": "VET",
+      "teamId": "red-bull",
+      "team": "Red Bull",
+      "run": 4,
+      "runStart": 2010
+    },
+    {
+      "year": 2013,
+      "driverId": "sebastian-vettel",
+      "driver": "Sebastian Vettel",
+      "code": "VET",
+      "teamId": "red-bull",
+      "team": "Red Bull",
+      "run": 4,
+      "runStart": 2010
+    },
+    {
+      "year": 2014,
+      "driverId": "lewis-hamilton",
+      "driver": "Lewis Hamilton",
+      "code": "HAM",
+      "teamId": "mercedes",
+      "team": "Mercedes",
+      "run": 7,
+      "runStart": 2014
+    },
+    {
+      "year": 2015,
+      "driverId": "lewis-hamilton",
+      "driver": "Lewis Hamilton",
+      "code": "HAM",
+      "teamId": "mercedes",
+      "team": "Mercedes",
+      "run": 7,
+      "runStart": 2014
+    },
+    {
+      "year": 2016,
+      "driverId": "nico-rosberg",
+      "driver": "Nico Rosberg",
+      "code": "ROS",
+      "teamId": "mercedes",
+      "team": "Mercedes",
+      "run": 7,
+      "runStart": 2014
+    },
+    {
+      "year": 2017,
+      "driverId": "lewis-hamilton",
+      "driver": "Lewis Hamilton",
+      "code": "HAM",
+      "teamId": "mercedes",
+      "team": "Mercedes",
+      "run": 7,
+      "runStart": 2014
+    },
+    {
+      "year": 2018,
+      "driverId": "lewis-hamilton",
+      "driver": "Lewis Hamilton",
+      "code": "HAM",
+      "teamId": "mercedes",
+      "team": "Mercedes",
+      "run": 7,
+      "runStart": 2014
+    },
+    {
+      "year": 2019,
+      "driverId": "lewis-hamilton",
+      "driver": "Lewis Hamilton",
+      "code": "HAM",
+      "teamId": "mercedes",
+      "team": "Mercedes",
+      "run": 7,
+      "runStart": 2014
+    },
+    {
+      "year": 2020,
+      "driverId": "lewis-hamilton",
+      "driver": "Lewis Hamilton",
+      "code": "HAM",
+      "teamId": "mercedes",
+      "team": "Mercedes",
+      "run": 7,
+      "runStart": 2014
+    },
+    {
+      "year": 2021,
+      "driverId": "max-verstappen",
+      "driver": "Max Verstappen",
+      "code": "VER",
+      "teamId": "red-bull",
+      "team": "Red Bull",
+      "run": 4,
+      "runStart": 2021
+    },
+    {
+      "year": 2022,
+      "driverId": "max-verstappen",
+      "driver": "Max Verstappen",
+      "code": "VER",
+      "teamId": "red-bull",
+      "team": "Red Bull",
+      "run": 4,
+      "runStart": 2021
+    },
+    {
+      "year": 2023,
+      "driverId": "max-verstappen",
+      "driver": "Max Verstappen",
+      "code": "VER",
+      "teamId": "red-bull",
+      "team": "Red Bull",
+      "run": 4,
+      "runStart": 2021
+    },
+    {
+      "year": 2024,
+      "driverId": "max-verstappen",
+      "driver": "Max Verstappen",
+      "code": "VER",
+      "teamId": "red-bull",
+      "team": "Red Bull",
+      "run": 4,
+      "runStart": 2021
+    },
+    {
+      "year": 2025,
+      "driverId": "lando-norris",
+      "driver": "Lando Norris",
+      "code": "NOR",
+      "teamId": "mclaren",
+      "team": "McLaren",
+      "run": 1,
+      "runStart": 2025
+    },
+    {
+      "year": 2026,
+      "driverId": "kimi-antonelli",
+      "driver": "Kimi Antonelli",
+      "code": "ANT",
+      "teamId": "mercedes",
+      "team": "Mercedes",
+      "run": 1,
+      "runStart": 2026
+    }
+  ],
+  "eras": [
+    {
+      "from": 1950,
+      "to": 1953,
+      "change": "World Championship begins",
+      "seasons": 4,
+      "champTeams": [
+        "Alfa Romeo",
+        "Ferrari"
+      ],
+      "longestRun": {
+        "teamId": "alfa-romeo",
+        "team": "Alfa Romeo",
+        "length": 2,
+        "from": 1950,
+        "to": 1951
+      },
+      "dynasty": false,
+      "firstYear": {
+        "team": "Alfa Romeo",
+        "driver": "Nino Farina"
+      },
+      "reigningKeptIt": null,
+      "complete": true
+    },
+    {
+      "from": 1954,
+      "to": 1960,
+      "change": "2.5-litre engines",
+      "seasons": 7,
+      "champTeams": [
+        "Mercedes",
+        "Ferrari",
+        "Maserati",
+        "Cooper"
+      ],
+      "longestRun": {
+        "teamId": "mercedes",
+        "team": "Mercedes",
+        "length": 2,
+        "from": 1954,
+        "to": 1955
+      },
+      "dynasty": false,
+      "firstYear": {
+        "team": "Mercedes",
+        "driver": "Juan Manuel Fangio"
+      },
+      "reigningKeptIt": false,
+      "complete": true
+    },
+    {
+      "from": 1961,
+      "to": 1965,
+      "change": "1.5-litre engines",
+      "seasons": 5,
+      "champTeams": [
+        "Ferrari",
+        "BRM",
+        "Lotus"
+      ],
+      "longestRun": {
+        "teamId": "ferrari",
+        "team": "Ferrari",
+        "length": 1,
+        "from": 1961,
+        "to": 1961
+      },
+      "dynasty": false,
+      "firstYear": {
+        "team": "Ferrari",
+        "driver": "Phil Hill"
+      },
+      "reigningKeptIt": false,
+      "complete": true
+    },
+    {
+      "from": 1966,
+      "to": 1982,
+      "change": "3-litre engines",
+      "seasons": 17,
+      "champTeams": [
+        "Brabham",
+        "Lotus",
+        "Matra",
+        "Tyrrell",
+        "McLaren",
+        "Ferrari",
+        "Williams"
+      ],
+      "longestRun": {
+        "teamId": "brabham",
+        "team": "Brabham",
+        "length": 2,
+        "from": 1966,
+        "to": 1967
+      },
+      "dynasty": false,
+      "firstYear": {
+        "team": "Brabham",
+        "driver": "Jack Brabham"
+      },
+      "reigningKeptIt": false,
+      "complete": true
+    },
+    {
+      "from": 1983,
+      "to": 1988,
+      "change": "Flat floors, ground effect banned",
+      "seasons": 6,
+      "champTeams": [
+        "Brabham",
+        "McLaren",
+        "Williams"
+      ],
+      "longestRun": {
+        "teamId": "mclaren",
+        "team": "McLaren",
+        "length": 4,
+        "from": 1988,
+        "to": 1991
+      },
+      "dynasty": true,
+      "firstYear": {
+        "team": "Brabham",
+        "driver": "Nelson Piquet"
+      },
+      "reigningKeptIt": false,
+      "complete": true
+    },
+    {
+      "from": 1989,
+      "to": 1994,
+      "change": "Turbos banned, 3.5-litre engines",
+      "seasons": 6,
+      "champTeams": [
+        "McLaren",
+        "Williams",
+        "Benetton"
+      ],
+      "longestRun": {
+        "teamId": "williams",
+        "team": "Williams",
+        "length": 2,
+        "from": 1992,
+        "to": 1993
+      },
+      "dynasty": false,
+      "firstYear": {
+        "team": "McLaren",
+        "driver": "Alain Prost"
+      },
+      "reigningKeptIt": true,
+      "complete": true
+    },
+    {
+      "from": 1995,
+      "to": 1997,
+      "change": "3-litre engines",
+      "seasons": 3,
+      "champTeams": [
+        "Benetton",
+        "Williams"
+      ],
+      "longestRun": {
+        "teamId": "williams",
+        "team": "Williams",
+        "length": 2,
+        "from": 1996,
+        "to": 1997
+      },
+      "dynasty": false,
+      "firstYear": {
+        "team": "Benetton",
+        "driver": "Michael Schumacher"
+      },
+      "reigningKeptIt": true,
+      "complete": true
+    },
+    {
+      "from": 1998,
+      "to": 2005,
+      "change": "Narrow cars, grooved tyres",
+      "seasons": 8,
+      "champTeams": [
+        "McLaren",
+        "Ferrari",
+        "Renault"
+      ],
+      "longestRun": {
+        "teamId": "ferrari",
+        "team": "Ferrari",
+        "length": 5,
+        "from": 2000,
+        "to": 2004
+      },
+      "dynasty": true,
+      "firstYear": {
+        "team": "McLaren",
+        "driver": "Mika Häkkinen"
+      },
+      "reigningKeptIt": false,
+      "complete": true
+    },
+    {
+      "from": 2006,
+      "to": 2008,
+      "change": "2.4-litre V8s",
+      "seasons": 3,
+      "champTeams": [
+        "Renault",
+        "Ferrari",
+        "McLaren"
+      ],
+      "longestRun": {
+        "teamId": "ferrari",
+        "team": "Ferrari",
+        "length": 1,
+        "from": 2007,
+        "to": 2007
+      },
+      "dynasty": false,
+      "firstYear": {
+        "team": "Renault",
+        "driver": "Fernando Alonso"
+      },
+      "reigningKeptIt": true,
+      "complete": true
+    },
+    {
+      "from": 2009,
+      "to": 2013,
+      "change": "Aero overhaul, slicks, KERS",
+      "seasons": 5,
+      "champTeams": [
+        "Brawn",
+        "Red Bull"
+      ],
+      "longestRun": {
+        "teamId": "red-bull",
+        "team": "Red Bull",
+        "length": 4,
+        "from": 2010,
+        "to": 2013
+      },
+      "dynasty": true,
+      "firstYear": {
+        "team": "Brawn",
+        "driver": "Jenson Button"
+      },
+      "reigningKeptIt": false,
+      "complete": true
+    },
+    {
+      "from": 2014,
+      "to": 2016,
+      "change": "V6 turbo-hybrids",
+      "seasons": 3,
+      "champTeams": [
+        "Mercedes"
+      ],
+      "longestRun": {
+        "teamId": "mercedes",
+        "team": "Mercedes",
+        "length": 7,
+        "from": 2014,
+        "to": 2020
+      },
+      "dynasty": true,
+      "firstYear": {
+        "team": "Mercedes",
+        "driver": "Lewis Hamilton"
+      },
+      "reigningKeptIt": false,
+      "complete": true
+    },
+    {
+      "from": 2017,
+      "to": 2021,
+      "change": "Wider, faster cars",
+      "seasons": 5,
+      "champTeams": [
+        "Mercedes",
+        "Red Bull"
+      ],
+      "longestRun": {
+        "teamId": "red-bull",
+        "team": "Red Bull",
+        "length": 4,
+        "from": 2021,
+        "to": 2024
+      },
+      "dynasty": true,
+      "firstYear": {
+        "team": "Mercedes",
+        "driver": "Lewis Hamilton"
+      },
+      "reigningKeptIt": true,
+      "complete": true
+    },
+    {
+      "from": 2022,
+      "to": 2025,
+      "change": "Ground-effect cars return",
+      "seasons": 4,
+      "champTeams": [
+        "Red Bull",
+        "McLaren"
+      ],
+      "longestRun": {
+        "teamId": "mclaren",
+        "team": "McLaren",
+        "length": 1,
+        "from": 2025,
+        "to": 2025
+      },
+      "dynasty": false,
+      "firstYear": {
+        "team": "Red Bull",
+        "driver": "Max Verstappen"
+      },
+      "reigningKeptIt": true,
+      "complete": true
+    },
+    {
+      "from": 2026,
+      "to": 2026,
+      "change": "New hybrid engines, active aero",
+      "seasons": 1,
+      "champTeams": [
+        "Mercedes"
+      ],
+      "longestRun": {
+        "teamId": "mercedes",
+        "team": "Mercedes",
+        "length": 1,
+        "from": 2026,
+        "to": 2026
+      },
+      "dynasty": false,
+      "firstYear": {
+        "team": "Mercedes",
+        "driver": "Kimi Antonelli"
+      },
+      "reigningKeptIt": false,
+      "complete": false
+    }
+  ],
+  "summary": {
+    "finishedEras": 12,
+    "erasWithDynasty": 5,
+    "resets": 13,
+    "resetsWonByReigningTeam": 5,
+    "longest": {
+      "year": 2014,
+      "driverId": "lewis-hamilton",
+      "driver": "Lewis Hamilton",
+      "code": "HAM",
+      "teamId": "mercedes",
+      "team": "Mercedes",
+      "run": 7,
+      "runStart": 2014
+    }
+  }
+}

@@ -1,0 +1,178 @@
+---
+// Infographic: "Do rule changes create dynasties?"
+// Data: data/infographics/rule-changes-dynasties.json (derive-infographics.mjs).
+// compact = the homepage strip; full = strip + era grid + table.
+interface Props { data: any; compact?: boolean; href?: string }
+const { data, compact = false, href } = Astro.props;
+
+const seasons: any[] = data.seasons;
+const eras: any[] = data.eras;
+const s = data.summary;
+const resetYears = new Set(eras.filter((e: any) => e.from > data.firstYear).map((e: any) => e.from));
+const shade = (run: number) => (run >= data.dynastyMin ? "dyn" : run === 2 ? "two" : "one");
+const decades = seasons.filter((x: any) => x.year % 10 === 0).map((x: any) => x.year);
+const latest = eras.at(-1);
+// The last earlier reset that the same team also won from outside (the "this has happened before" line)
+const echo = eras.filter((e: any) => e !== latest && e.reigningKeptIt === false && e.firstYear?.team === latest.firstYear?.team).at(-1);
+const echoStreak = echo && echo.longestRun.from === echo.from && echo.longestRun.length >= 2 ? echo.longestRun.length : 0;
+const longest = s.longest;
+---
+
+<div class={compact ? "rcd compact" : "rcd"}>
+  {!compact && (
+    <div class="rcd-stats">
+      <div class="st"><span class="st-n">{s.resets}</span><span class="st-l">rule resets since {eras[1].from}</span></div>
+      <div class="st"><span class="st-n">{s.resetsWonByReigningTeam}</span><span class="st-l">times the reigning team still won year one</span></div>
+      <div class="st"><span class="st-n">{longest.run}</span><span class="st-l">{longest.team} titles in a row from {longest.year}, the record</span></div>
+    </div>
+  )}
+
+  <div class="strip" role="img" aria-label={`Drivers' champions ${data.firstYear} to ${data.lastYear}; dark bars are streaks of ${data.dynastyMin} or more titles for one team; red lines are rule resets`}>
+    {seasons.map((x: any) => (
+      <span
+        class={`cell ${shade(x.run)}${resetYears.has(x.year) ? " reset" : ""}`}
+        title={`${x.year} · ${x.driver} · ${x.team}${x.run >= 2 ? ` (${x.run} in a row from ${x.runStart})` : ""}`}
+      ></span>
+    ))}
+  </div>
+  <div class="axis">
+    {decades.map((y: number) => (
+      <span style={`left:${((y - data.firstYear) / seasons.length) * 100}%`}>{y}</span>
+    ))}
+  </div>
+  <div class="legend">
+    <span><i class="k dyn"></i>{data.dynastyMin}+ titles in a row, one team</span>
+    <span><i class="k two"></i>2 in a row</span>
+    <span><i class="k rst"></i>rule reset</span>
+  </div>
+
+  {compact ? (
+    <p class="take">
+      {echo
+        ? <>{latest.firstYear.team} won year one of the {latest.from} rules, just as it did in {echo.from}.{echoStreak ? <> That {echo.from} title started a {echoStreak}-year streak.</> : null}</>
+        : <>The reigning team kept the title through {s.resetsWonByReigningTeam} of {s.resets} rule resets.</>}
+      {href && <> <a href={href}>See every era →</a></>}
+    </p>
+  ) : (
+    <>
+      <h2 class="sec">Era by era</h2>
+      <div class="eras">
+        {eras.map((e: any) => (
+          <div class="era">
+            <div class="era-hd">
+              <span class="era-yr">{e.from}{e.to > e.from ? `–${String(e.to).slice(2)}` : ""}</span>
+              <span class="era-ch">{e.change}</span>
+            </div>
+            <div class="chips">
+              {seasons.filter((x: any) => x.year >= e.from && x.year <= e.to).map((x: any) => (
+                <a class={`chip${x.run >= data.dynastyMin ? " dyn" : ""}`} href={`/drivers/${x.driverId}`} title={`${x.driver} · ${x.team}`}>
+                  <span class="c-yr">{x.year}</span>
+                  <span class="c-cd">{x.code}</span>
+                  <span class="c-tm">{x.team}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <h2 class="sec">The numbers</h2>
+      <div class="card">
+        <div class="table-scroll">
+          <table data-record-table>
+            <thead>
+              <tr>
+                <th class="l" data-sort="rank" data-type="num">Rules</th>
+                <th class="l" data-sort="change" data-type="text">Change</th>
+                <th data-sort="seasons" data-type="num">Seasons</th>
+                <th class="l" data-sort="first" data-type="text">Year-one team</th>
+                <th class="l" data-sort="kept" data-type="text">Reigning team kept it</th>
+                <th data-sort="streak" data-type="num">Longest streak begun</th>
+                <th data-sort="teams" data-type="num">Champion teams</th>
+              </tr>
+            </thead>
+            <tbody>
+              {eras.map((e: any) => (
+                <tr
+                  class={e.dynasty ? "champ" : ""}
+                  data-rank={e.from} data-change={e.change} data-seasons={e.seasons}
+                  data-first={e.firstYear?.team ?? ""} data-kept={e.reigningKeptIt === null ? "" : e.reigningKeptIt ? "yes" : "no"}
+                  data-streak={e.longestRun.length} data-teams={e.champTeams.length}
+                >
+                  <td class="l mono">{e.from}{e.to > e.from ? `–${e.to}` : ""}</td>
+                  <td class="l">{e.change}</td>
+                  <td class="mono">{e.seasons}{e.complete ? "" : "*"}</td>
+                  <td class="l">{e.firstYear?.team}</td>
+                  <td class="l">{e.reigningKeptIt === null ? "—" : e.reigningKeptIt ? "Yes" : "No"}</td>
+                  <td class="mono">{e.longestRun.length}{e.longestRun.length > 1 ? ` · ${e.longestRun.team} ${e.longestRun.from}–${String(e.longestRun.to).slice(2)}` : ""}</td>
+                  <td class="mono">{e.champTeams.length}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="tbl-note">
+          Team = the team the drivers' champion won the most races with that year. A streak counts drivers' titles for one team in consecutive years and is listed under the era it began in, even if it ran past the next rule change. Gold rows saw a streak of {data.dynastyMin} or more begin. * Still running. Source: F1DB.
+        </p>
+      </div>
+    </>
+  )}
+</div>
+
+<style>
+  .rcd { font-variant-numeric: tabular-nums; }
+  .rcd-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px; }
+  .st { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+  .st-n { font-family: var(--mono); font-size: 26px; font-weight: 700; color: var(--ink); line-height: 1; }
+  .st-l { font-size: 12px; color: var(--dim); line-height: 1.35; }
+
+  .strip { display: flex; gap: 1px; height: 46px; align-items: stretch; }
+  .compact .strip { height: 30px; }
+  .cell { flex: 1 1 0; min-width: 0; border-radius: 1px; background: var(--line); position: relative; }
+  .cell.two { background: #b9bcc3; }
+  .cell.dyn { background: var(--ink); }
+  .cell.reset { box-shadow: -2px 0 0 0 var(--red); }
+  .axis { position: relative; height: 16px; margin-top: 4px; }
+  .axis span { position: absolute; transform: translateX(-2px); font-family: var(--mono); font-size: 10px; color: var(--faint); }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 11px; color: var(--dim); margin-top: 4px; }
+  .k { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; background: var(--line); }
+  .k.dyn { background: var(--ink); }
+  .k.two { background: #b9bcc3; }
+  .k.rst { width: 2px; background: var(--red); border-radius: 0; }
+
+  .take { font-size: 13px; color: var(--ink); line-height: 1.5; margin: 10px 0 0; }
+  .take a { color: var(--red); font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .take a:hover { text-decoration: underline; }
+
+  .sec { font-family: var(--disp); font-size: 20px; font-weight: 700; margin: 28px 0 10px; color: var(--ink); }
+  .eras { display: flex; flex-direction: column; gap: 8px; }
+  .era { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--red); border-radius: 6px; padding: 10px 12px; }
+  .era-hd { display: flex; gap: 10px; align-items: baseline; margin-bottom: 8px; }
+  .era-yr { font-family: var(--mono); font-size: 12px; font-weight: 700; color: var(--red); }
+  .era-ch { font-size: 13px; font-weight: 600; color: var(--ink); }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { display: flex; flex-direction: column; min-width: 64px; padding: 4px 7px; border: 1px solid var(--line); border-radius: 4px; text-decoration: none; background: var(--surface); }
+  .chip:hover { border-color: var(--ink); }
+  .chip.dyn { background: var(--champ); border-color: var(--champ-edge); }
+  .c-yr { font-family: var(--mono); font-size: 10px; color: var(--faint); }
+  .c-cd { font-family: var(--disp); font-size: 15px; font-weight: 700; color: var(--ink); letter-spacing: .02em; }
+  .c-tm { font-size: 10px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 88px; }
+
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .table-scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  thead th { font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--faint); text-align: right; padding: 9px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; cursor: pointer; user-select: none; }
+  thead th.l { text-align: left; }
+  tbody td { padding: 8px 10px; border-bottom: 1px solid var(--line2); text-align: right; color: var(--dim); white-space: nowrap; }
+  tbody td.l { text-align: left; color: var(--ink); }
+  tbody td.mono { font-family: var(--mono); font-size: 12px; }
+  tbody tr.champ td { background: var(--champ); }
+  tbody tr:last-child td { border-bottom: none; }
+  .tbl-note { font-size: 11px; color: var(--faint); padding: 8px 12px 10px; margin: 0; border-top: 1px solid var(--line); line-height: 1.5; }
+
+  @media (max-width: 560px) {
+    .rcd-stats { grid-template-columns: 1fr; }
+    .strip { gap: 0; }
+    .axis span:nth-child(even) { display: none; }
+  }
+</style>

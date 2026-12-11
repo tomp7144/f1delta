@@ -1,0 +1,14 @@
+---
+// Draws one infographic by slug. Add a new kind here when a new drawing is built.
+import fs from "node:fs";
+import path from "node:path";
+import RuleChangesDynasties from "./RuleChangesDynasties.astro";
+
+interface Props { slug: string; compact?: boolean; href?: string }
+const { slug, compact = false, href } = Astro.props;
+const { infographics } = JSON.parse(fs.readFileSync(path.resolve("./data/infographics/index.json"), "utf8"));
+const entry = infographics.find((g: any) => g.slug === slug);
+let data: any = null;
+try { data = JSON.parse(fs.readFileSync(path.resolve(`./data/infographics/${slug}.json`), "utf8")); } catch {}
+---
+{entry && data && entry.kind === "rule-changes-dynasties" && <RuleChangesDynasties data={data} compact={compact} href={href} />}
